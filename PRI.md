@@ -1,6 +1,0 @@
-- Controllare e/o mettere in sicurezza l'ambiente
-- Dolore, rossore/calore e gonfiore
-- MOvimento, TOsse, REspiro
-- Rinfrescare il viso e darle un goccio d'acqua
-- Pallore e sudorazione fredda
-- Fisico e psicologico
