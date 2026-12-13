@@ -1,0 +1,11 @@
+- **Definizione**: Soggetti indipendenti dall'imprenditore con i quali vengono stipulati contratti di lavoro autonomo o d'impresa per promuovere o concludere affari.
+- **Principali Figure**:
+    - **Agente di Commercio (art. 1742 c.c.)**: Lavoratore autonomo stabilmente incaricato da una o più imprese (_preponenti_) di promuovere la conclusione di contratti in una determinata zona geografica.
+    - **Mandatario (art. 1703 c.c.)**: Soggetto che si obbliga a compiere uno o più atti giuridici nell'interesse dell'imprenditore (con o senza rappresentanza).
+    - **Mediatore / Broker (art. 1754 c.c.)**: Soggetto terzo e **imparziale** che mette in relazione due o più parti per la conclusione di un affare, senza essere legato ad esse da rapporti di collaborazione o dipendenza. Ha diritto alla provvigione da **entrambe le parti** se l'affare viene concluso grazie al suo intervento (art. 1755 c.c.).
+    - **Procacciatore d'Affari**: Figura atipica che, in modo occasionale e saltuario, segnala opportunità commerciali all'imprenditore senza vincoli di stabilità o di zona.
+- **Focus sulla Disciplina dell'Agente di Commercio**:
+    - **Tipologie**: Può operare come **Monomandatario** (rappresenta un'unica azienda) o **Plurimandatario**(rappresenta più aziende non in concorrenza tra loro).
+    - **Diritti dell'Agente**: Diritto alla provvigione per gli affari andati a buon fine, diritto all'esclusiva di zona, diritto all'indennità di fine rapporto (FIRR) e diritto alla rendicontazione trimestrale delle provvigioni.
+    - **Doveri dell'Agente**: Agire con lealtà e buona fede, attenersi alle istruzioni dell'azienda, obbligo costante di informazione sul mercato, divieto di concorrenza, iscrizione obbligatoria ad **ENASARCO** e gestione in proprio di Partita IVA e contabilità.
+    - **Confronto Agente (Autonomo) vs Dipendente**: L'agente percepisce un compenso variabile a provvigione, gode di totale autonomia di orari e itinerari e sopporta in proprio il rischio d'impresa e le spese di gestione; il lavoratore subordinato percepisce uno stipendio fisso mensile, segue orari e direttive datoriali ed è totalmente esonerato dal rischio d'impresa.
