@@ -1,0 +1,14 @@
+- **Definizione di Lavoratore Subordinato (art. 2094 c.c.)**: È prestatore di lavoro subordinato chi si obbliga, mediante retribuzione, a collaborare nell'impresa, prestando il proprio lavoro intellettuale o manuale alle dipendenze e sotto la direzione dell'imprenditore.
+- **Caratteristiche del Rapporto Subordinato**:
+    - Assoggettamento al **vincolo di subordinazione** (il datore determina tempi, luoghi, riposi e direttive della prestazione).
+    - Offerta di un'**obbligazione di mezzi** in modo continuativo (a differenza del lavoratore autonomo che offre un'obbligazione di risultato).
+    - **Esonero dal rischio economico e giuridico** dell'attività, che ricade interamente sull'impresa.
+    - **Percezione di una retribuzione** commisurata al tempo di lavoro.
+- **Figure Giuridiche Tipiche con Poteri ex Lege**:
+    - **Institore / Istitutore (art. 2203 c.c.)**: Definibile come il **vertice operativo** dell'azienda ("direttore generale"), preposto dal titolare all'esercizio dell'intera impresa, di un ramo di essa o di una sede secondaria. La legge gli attribuisce a priori un potere generale di gestione e rappresentanza sia sostanziale che processuale, con il solo limite legale del divieto di alienare o ipotecare beni immobili dell'imprenditore senza espressa autorizzazione. I termini "institore" (forma tecnica del Codice) ed "istitutore" sono sinonimi nel linguaggio professionale.
+    - **Procuratore (art. 2209 c.c.)**: Collaboratore con mansioni direttive il cui potere di gestione e rappresentanza è circoscritto ad un determinato settore aziendale o a uno specifico tipo di affari (es. responsabile acquisti).
+    - **Commesso (art. 2210 c.c.)**: Collaboratore esecutivo preposto al contatto diretto con il pubblico o con i clienti per le operazioni ordinarie dell'impresa.
+- **Classificazione della Prestazione Lavorativa (art. 2095 c.c.)**:
+    - **Categoria**: Il raggruppamento legale macroscopico che individua il ruolo del lavoratore nella struttura aziendale. Le categorie legali sono quattro: **Dirigenti**, **Quadri**, **Impiegati** e **Operai**.
+    - **Qualifica**: Complesso delle competenze richieste per un determinato ruolo, che individua lo status professionale ed il livello retributivo stabiliti dai Contratti Collettivi (CCNL) (es. Grafico Impaginatore Senior, Macchinista Offset).
+    - **Mansioni**: Insieme dei compiti specifici e delle attività concrete che il lavoratore è tenuto a svolgere quotidianamente (art. 2103 c.c.).
